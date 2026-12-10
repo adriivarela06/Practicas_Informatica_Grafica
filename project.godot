@@ -20,6 +20,10 @@ config/icon="res://icon.svg"
 Utilidades="*uid://ckxj4tps0geu4"
 GeneradorMallas="*uid://s5pg5wlwwu85"
 
+[debug]
+
+gdscript/warnings/inference_on_variant=0
+
 [display]
 
 window/stretch/mode="canvas_items"

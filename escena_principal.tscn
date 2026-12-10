@@ -240,6 +240,7 @@ data = PackedVector3Array(-0.5, 0.16659999, 0.5, 0.5, 0.16659999, 0.5, -0.5, -0.
 script = ExtResource("1_el456")
 
 [node name="CamaraP1-P2-P3" type="Node3D" parent="." unique_id=744937648]
+visible = false
 
 [node name="Luz" type="DirectionalLight3D" parent="CamaraP1-P2-P3" unique_id=1902264148]
 transform = Transform3D(0.89197534, -0.10605333, 0.43946874, -0.08122639, 0.9186804, 0.38656002, -0.4447273, -0.38049844, 0.8108259, 1.7233188, 1.9029562, 2.6901119)
@@ -274,21 +275,27 @@ script = ExtResource("5_el456")
 
 [node name="AmongUs" parent="ObjetosP2" unique_id=362076459 instance=ExtResource("6_ecv3s")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+visible = false
 
 [node name="Craneo" type="MeshInstance3D" parent="ObjetosP2" unique_id=1829763120]
 transform = Transform3D(0.003, 0, 0, 0, -1.3113416e-10, 0.003, 0, -0.003, -1.3113416e-10, 0, 0, 0)
+visible = false
 mesh = ExtResource("7_a5wfb")
 
 [node name="Cubo8vertices" type="MeshInstance3D" parent="ObjetosP2" unique_id=67770934]
+visible = false
 script = ExtResource("8_el456")
 
 [node name="Cubo24vertices" type="MeshInstance3D" parent="ObjetosP2" unique_id=1661893897]
+visible = false
 script = ExtResource("9_el456")
 
 [node name="Revolucion" type="MeshInstance3D" parent="ObjetosP2" unique_id=1724590871]
+visible = false
 script = ExtResource("10_el456")
 
 [node name="ObjetosP3" type="Node3D" parent="." unique_id=434665094]
+visible = false
 
 [node name="Tocadiscos" type="Node3D" parent="ObjetosP3" unique_id=1204996218]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
