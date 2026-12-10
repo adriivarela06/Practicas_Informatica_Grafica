@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b6kn5jbalqd81"
+path="res://.godot/imported/Goat skull.obj-69127b690fbbf588a7c6856a0f204460.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Goat skull.obj-69127b690fbbf588a7c6856a0f204460.mesh"]
+
+source_file="res://Modelos_3D/goat_skull_obj_0/Goat skull.obj"
+dest_files=["res://.godot/imported/Goat skull.obj-69127b690fbbf588a7c6856a0f204460.mesh", "res://.godot/imported/Goat skull.obj-69127b690fbbf588a7c6856a0f204460.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
